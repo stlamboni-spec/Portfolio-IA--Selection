@@ -1,10 +1,7 @@
 # Multi-Pipeline AI Production Portfolio (FastAPI, MLOps & Cloud Infrastructure)
 
-![Python](https://shields.io)
-![FastAPI](https://shields.io)
-![PyTorch](https://shields.io)
-![Kubernetes](https://shields.io)
-![Observability](https://shields.io)
+**Stack:** `Python 3.11+` • `FastAPI` • `PyTorch (PEFT/LoRA)` • `Kubernetes & Helm` • `Prometheus & Grafana`
+
 
 Welcome to my professional AI, MLOps, and Cloud Infrastructure portfolio. This repository contains a production-ready, enterprise ecosystem demonstrating **23 end-to-end Machine Learning, Deep Learning, and Generative AI microservices** focusing on cloud orchestration, modular architecture, strict data validation, infrastructure resilience, and clean code deployment.
 
@@ -140,6 +137,6 @@ This multi-container layout stands up the API Gateway, secure token validators, 
 ## 👤 Author
 
 **Labényamin Lamboni** — AI / MLOps & Data Pipelines Engineer  
-* 🐙 GitHub: [@stlamboni-spec](https://github.com)  * 🐙 GitHub: [@stlamboni-spec](https://github.com)
+* 🐙 GitHub: [@stlamboni-spec](https://github.com)/stlamboni-spec/Portfolio-IA--Selection.git
 
 
