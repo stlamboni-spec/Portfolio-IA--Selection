@@ -139,4 +139,5 @@ This multi-container layout stands up the API Gateway, secure token validators, 
 ## 👤 Author
 
 **Labényamin Lamboni** — AI / MLOps & Data Pipelines Engineer  
-* 🐙 GitHub: [@stlamboni-spec](https://github.com)
+* 🐙 GitHub: [@stlamboni-spec](https://github.com) * 
+
