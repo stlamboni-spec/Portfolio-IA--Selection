@@ -75,6 +75,7 @@ The codebase is organized into modular services covering the entire lifecycle of
 git clone https://github.com
 cd Portfolio-IA--Selection
 pip install -r requirements.txt
+
 ```
 
 ### 2. Run the Pipelines
@@ -139,5 +140,6 @@ This multi-container layout stands up the API Gateway, secure token validators, 
 ## 👤 Author
 
 **Labényamin Lamboni** — AI / MLOps & Data Pipelines Engineer  
-* 🐙 GitHub: [@stlamboni-spec](https://github.com) * 
+* 🐙 GitHub: [@stlamboni-spec](https://github.com)  * 🐙 GitHub: [@stlamboni-spec](https://github.com)
+
 
