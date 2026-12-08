@@ -69,7 +69,7 @@ The codebase is organized into modular services covering the entire lifecycle of
 ### 1. Installation
 
 ```bash
-git clone https://github.com
+git clone https://github.com/stlamboni-spec/Portfolio-IA--Selection.git
 cd Portfolio-IA--Selection
 pip install -r requirements.txt
 ```
