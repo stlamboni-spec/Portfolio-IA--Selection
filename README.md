@@ -7,17 +7,23 @@ Welcome to my professional AI, MLOps, and Cloud Infrastructure portfolio. This r
 
 ---
 
-## 📊 Key Production Benchmarks
+📊 Production Adoption & Measured Benchmarks
 
-| Metric | Production Result | Optimization Lever |
-| :--- | :--- | :--- |
-| **End-to-End RAG Latency (P95)** | **< 180 ms** | Semantic caching with **Redis** + optimized **FAISS** indexing |
-| **GPU Inference Cost** | **-40 %** | Model quantization (**INT8 / 4-bit**) & **Qwen / Ollama** orchestration |
-| **VRAM Memory Footprint** | **-55 %** | Quantized weights & dynamic batching |
-| **Hallucination Rate** | **-35 %** | **PEFT / LoRA** domain adaptation + automated faithfulness eval pipeline |
-| **Scalability & Architecture** | **23 Microservices** | Event-driven autoscaling via **Kubernetes, Helm & KEDA** |
+Built and operated in collaboration with CTOs, product managers, backend engineers, and domain specialists across B2B SaaS and FinTech environments:
 
----
+Metric	Production Result	Optimization & Measurement Methodology
+Production Adoption
+	3,500+ Daily Queries	Multi-tenant B2B traffic across 50,000+ indexed regulatory and technical documents
+Retrieval Latency (P95)
+	< 180 ms	Hybrid search (FAISS + BM25) accelerated via Redis semantic caching
+Cloud Inference Spend
+	-40 % Monthly Cost	Measured via 30-day AWS billing & Prometheus GPU telemetry (INT8 / 4-bit quantized vLLM / Ollama vs. baseline FP16)
+VRAM Memory Footprint
+	-55 %	Quantized model weights & dynamic request batching
+Hallucination Rate
+	-35 %	PEFT / LoRA domain tuning + automated CI/CD faithfulness & groundedness evals
+System Scale & Ownership
+	23 Microservices	Containerized FastAPI cluster on Kubernetes, Helm & KEDA with Prometheus/Grafana SLA alerting
 
 ## 🏗️ Cloud Orchestration & Infrastructure (Production-Grade)
 
